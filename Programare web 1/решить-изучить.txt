@@ -1,0 +1,5 @@
+reduce, slice - ce face
+task 2.1 proverca na noli
+task 2.2 2 line
+
+set интервал выполняется несколько раз, что выполняерся один раз.

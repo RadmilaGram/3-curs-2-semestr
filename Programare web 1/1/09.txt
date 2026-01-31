@@ -1,0 +1,32 @@
+// let a = prompt("Первое:");
+// let b = prompt("Второе:");
+
+// if (!isNaN(a) && !isNaN(b)) {
+//   a = Math.floor(a);
+//   b = Math.floor(b);
+//   if (a > b) {
+//     [a, b] = [b, a];
+//   }
+
+//   let sum = 0;
+//   for (let i = a; i <= b; i++) {
+//     sum += i;
+//   }
+//   console.log("Сумма: " + sum);
+// } else if (a.length === 1 && b.length === 1) {
+//   let codeA = a.charCodeAt(0);
+//   let codeB = b.charCodeAt(0);
+//   if (codeA > codeB) {
+//     let tempCode = codeA;
+//     codeA = codeB;
+//     codeB = tempCode;
+//   }
+
+//   let letters = "";
+//   for (let code = codeA; code <= codeB; code++) {
+//     letters += String.fromCharCode(code);
+//   }
+//   console.log(letters);
+// } else {
+//   console.log("Ошибка: оба должны быть числами или обе — буквы");
+// }

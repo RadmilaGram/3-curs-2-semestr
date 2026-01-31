@@ -1,0 +1,2 @@
+Cascha Premium Mahagoni Sopran
+DELETE FROM music_shop_db.product_type WHERE ID=25;
